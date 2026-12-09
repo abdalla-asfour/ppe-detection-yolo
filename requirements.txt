@@ -1,0 +1,5 @@
+ultralytics>=8.3.0
+streamlit>=1.35
+opencv-python-headless
+pillow
+huggingface_hub
